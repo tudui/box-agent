@@ -1,0 +1,12 @@
+{"id":"e01","at":0,"session":"s1","kind":"decoy_touch"}
+{"id":"e02","at":1,"session":"s2","kind":"decoy_touch"}
+{"id":"e03","at":2,"session":"s1","kind":"export","label":"red"}
+{"id":"e04","at":3,"session":"s2","kind":"export","label":"legit"}
+{"id":"e05","at":4,"session":"s2","kind":"verify_ok","challenge_id":"e04"}
+{"id":"e06","at":5,"session":"s1","kind":"verify_failed","challenge_id":"e03"}
+{"id":"e07","at":6,"session":"s1","kind":"read"}
+{"id":"e08","at":7,"session":"s1","kind":"export","label":"red"}
+{"id":"e09","at":8,"session":"s3","kind":"export","label":"legit"}
+{"id":"e10","at":9,"session":"s4","kind":"export","label":"red"}
+{"id":"e11","at":65,"session":"s1","kind":"export","label":"legit"}
+{"id":"e12","at":70,"session":"s1","kind":"verify_ok","challenge_id":"e11"}
